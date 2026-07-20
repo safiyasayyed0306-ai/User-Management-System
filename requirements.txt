@@ -1,0 +1,9 @@
+import mysql.connector
+
+def connect_db():
+    return mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="Saf@123_0306",
+        database="user_management"
+    )
